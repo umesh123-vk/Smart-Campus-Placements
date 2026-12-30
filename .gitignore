@@ -1,0 +1,13 @@
+.env*
+!.env.example
+*.log
+*.mv.db
+*.trace.db
+data/
+runtime/
+target/
+node_modules/
+dist/
+.idea/
+.vscode/
+*.zip
